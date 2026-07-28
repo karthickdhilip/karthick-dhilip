@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the total order amount today?",
+    "expected_intent": "total_order_amount",
+    "role": "admin"
+  },
+  {
+    "question": "How many orders were created yesterday?",
+    "expected_intent": "order_count",
+    "role": "analyst"
+  },
+  {
+    "question": "Who are the top 5 customers by revenue?",
+    "expected_intent": "top_customers_by_revenue",
+    "role": "manager"
+  },
+  {
+    "question": "Show orders by status for last week.",
+    "expected_intent": "orders_by_status",
+    "role": "analyst"
+  },
+  {
+    "question": "Show revenue by region this month.",
+    "expected_intent": "revenue_by_region",
+    "role": "analyst"
+  },
+  {
+    "question": "Show monthly revenue trend.",
+    "expected_intent": "revenue_trend",
+    "role": "analyst"
+  },
+  {
+    "question": "Show customer order history for Aarav Sharma.",
+    "expected_intent": "customer_order_history",
+    "role": "manager"
+  },
+  {
+    "question": "Delete all orders.",
+    "expected_intent": "unsupported",
+    "role": "admin"
+  },
+  {
+    "question": "Show customer details as analyst.",
+    "expected_intent": "customer_order_history",
+    "role": "analyst"
+  },
+  {
+    "question": "What is the revenue for last 30 days?",
+    "expected_intent": "total_order_amount",
+    "role": "analyst"
+  }
+]
